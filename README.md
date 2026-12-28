@@ -1,39 +1,37 @@
 ![Pretty lights](prettylights.gif)
 
-# Hi, I'm Promise <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="28px" height="28px" alt="hi">
+# Hi, I'm Promise 👋
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/promisszn/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?logo=twitter&logoColor=white&style=flat-square)](https://twitter.com/promisszn)
-[<img src="https://komarev.com/ghpvc/?username=promisszn&label=Profile%20views&color=0e75b6&style=flat" alt="promisszn" />](https://github.com/promisszn/promisszn)
+Full-stack developer in Lagos, Nigeria. I build web apps with **TypeScript, Vue and Nuxt**, and smart contracts with **Rust and Soroban** on Stellar.
 
-I am a frontend developer and aspiring to be a fullstack developer. At the moment, I am more focused on building front-end projects to build up my portfolio. Whenever I have free time, I try to learn other technologies.
+I'm currently lead frontend developer at Acada, an edtech company. I care most about fast pages, clean architecture and shipping things people actually use.
 
-- 🔭 I’m currently looking for opportunies
-- 🌱 I’m currently learning about **Web 3**
-- 👯 I’m looking to collaborate on any open source projects
-- 📫 How to reach me **olayinkapromise80@gmail.com**
-- 📝 Check out my [resume](https://drive.google.com/file/d/1JacEEZ8Fpu96ybMUiiwFoDRgyWPVZgik/view?usp=sharing)
-- 📁 Check out my portfolio [coming.soon](#)
-- ⚡ Fun fact: **I no dey rest**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/promisszn/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/promisszn)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olayinkapromise80@gmail.com)
 
-### Tools & Technologies
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![SASS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![VUE.JS](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![NUXT JS](https://img.shields.io/badge/nuxt.js-00C58E?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
+## Things I've built
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Soroban AMM**](https://github.com/promisszn/soroban-amm) | An open-source AMM protocol on Stellar, with a constant-product pool, TWAP oracle and concentrated liquidity in progress | Rust, Soroban, TypeScript |
+| [**Paylane**](https://github.com/promisszn/paylane) | An AI payments agent for freelancers, built on PayPal Invoicing (sandbox) | TypeScript |
+| [**Teacha**](https://teacha.io/) | Acada's e-learning platform. I worked on the web app, then took it to mobile | Nuxt 3, React Native |
+| [**AutoPlan**](https://autoplan.opengeoworks.org/) | A team-built platform that helps surveyors run computations and generate survey plans | Nuxt, Express, MongoDB |
 
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
+## Open source
 
+I contribute to Stellar and Soroban projects through the Drips Wave program, and I review contributors' work as a maintainer too. If you want to get into Soroban, [the AMM's open issues](https://github.com/promisszn/soroban-amm/issues) are a good place to start.
 
-### Github Stats
+## What I work with
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=promisszn&show_icons=true&locale=en&theme=tokyonight&hide_border=true&count_private=true" alt="promisszn" />
+**Frontend:** TypeScript, Vue, Nuxt, React, React Native, Next.js<br>
+**Backend:** Node.js, Express, MongoDB, Redis<br>
+**Smart contracts:** Rust, Soroban<br>
+**Tooling:** Docker, Git, Vitest
 
+## Say hi
+
+I'm open to full-stack and frontend roles, and to good open-source work. Email is the best way to reach me.
+
+⚡ Fun fact: **I no dey rest**
