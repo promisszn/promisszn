@@ -13,13 +13,19 @@ I like taking products from first idea to production, whether that's with a team
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**Soroban AMM**](https://github.com/promisszn/soroban-amm) | An open-source AMM protocol on Stellar, with a constant-product pool, TWAP oracle and concentrated liquidity in progress | Rust, Soroban, TypeScript |
-| [**Paylane**](https://github.com/promisszn/paylane) | An AI payments agent for freelancers, built on PayPal Invoicing (sandbox) | TypeScript |
+| [**Paylane**](https://github.com/promisszn/paylane) | An AI payments agent for freelancers, built on PayPal Invoicing (sandbox) | Nuxt 4, TypeScript |
 | [**Teacha**](https://teacha.io/) | Exam prep and live tutoring for African students, covering WAEC, NECO and JAMB. I worked on the web app, then took it to mobile | Nuxt 3, React Native |
 | [**AutoPlan**](https://autoplan.opengeoworks.org/) | A team-built platform that helps surveyors run computations and generate survey plans | Nuxt, Express, MongoDB |
 
 ## Open source
 
-I contribute to Stellar and Soroban projects through the Drips Wave program, and I review contributors' work as a maintainer too. If you want to get into Soroban, [the AMM's open issues](https://github.com/promisszn/soroban-amm/issues) are a good place to start.
+I contribute to Stellar and Soroban projects through the Drips Wave program, and I review contributors' work as a maintainer too. Some of what I've added:
+
+- [**Stellar Learn**](https://github.com/noevidence1017/Stellar-learn) (Next.js, React): the world map and level pages for a pixel-art game that teaches Stellar
+- [**Clicked**](https://github.com/codebestia/clicked) (Next.js, React, Express): message search and wallet sign-in for a Web3 messaging app
+- [**use-stellar**](https://github.com/RaceeyXo/use-stellar) (TypeScript, Vue): Vue support for a library of React hooks
+
+If you want to get into Soroban, [the AMM's open issues](https://github.com/promisszn/soroban-amm/issues) are a good place to start.
 
 ## What I work with
 
