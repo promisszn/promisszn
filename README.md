@@ -16,7 +16,7 @@ I'm currently lead frontend developer at Acada, an edtech company. I care most a
 | --- | --- | --- |
 | [**Soroban AMM**](https://github.com/promisszn/soroban-amm) | An open-source AMM protocol on Stellar, with a constant-product pool, TWAP oracle and concentrated liquidity in progress | Rust, Soroban, TypeScript |
 | [**Paylane**](https://github.com/promisszn/paylane) | An AI payments agent for freelancers, built on PayPal Invoicing (sandbox) | TypeScript |
-| [**Teacha**](https://teacha.io/) | Acada's e-learning platform. I worked on the web app, then took it to mobile | Nuxt 3, React Native |
+| [**Teacha**](https://teacha.io/) | Exam prep and live tutoring for African students, covering WAEC, NECO and JAMB. I worked on the web app, then took it to mobile | Nuxt 3, React Native |
 | [**AutoPlan**](https://autoplan.opengeoworks.org/) | A team-built platform that helps surveyors run computations and generate survey plans | Nuxt, Express, MongoDB |
 
 ## Open source
