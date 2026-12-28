@@ -2,9 +2,9 @@
 
 # Hi, I'm Promise 👋
 
-Full-stack developer in Lagos, Nigeria. I build web apps with **TypeScript, Vue and Nuxt**, and smart contracts with **Rust and Soroban** on Stellar.
+Full-stack developer in Lagos, Nigeria. I build web apps with **TypeScript, React, Next.js, Vue and Nuxt**, and smart contracts with **Rust and Soroban** on Stellar.
 
-I'm currently lead frontend developer at Acada, an edtech company. I care most about fast pages, clean architecture and shipping things people actually use.
+I like taking products from first idea to production, whether that's with a team or on my own. I care most about fast pages, clean architecture and shipping things people actually use.
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olayinkapromise80@gmail.com)
 
@@ -23,13 +23,13 @@ I contribute to Stellar and Soroban projects through the Drips Wave program, and
 
 ## What I work with
 
-**Frontend:** TypeScript, Vue, Nuxt, React, React Native, Next.js<br>
+**Frontend:** TypeScript, React, Next.js, Vue, Nuxt, React Native<br>
 **Backend:** Node.js, Express, MongoDB, Redis<br>
 **Smart contracts:** Rust, Soroban<br>
 **Tooling:** Docker, Git, Vitest
 
 ## Say hi
 
-I'm open to full-stack and frontend roles, and to good open-source work. Email is the best way to reach me.
+Building something interesting, or have an open-source project that could use a hand? Email is the best way to reach me.
 
 ⚡ Fun fact: **I no dey rest**
