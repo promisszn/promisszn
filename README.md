@@ -6,8 +6,6 @@ Full-stack developer in Lagos, Nigeria. I build web apps with **TypeScript, Vue 
 
 I'm currently lead frontend developer at Acada, an edtech company. I care most about fast pages, clean architecture and shipping things people actually use.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/promisszn/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/promisszn)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:olayinkapromise80@gmail.com)
 
 ## Things I've built
